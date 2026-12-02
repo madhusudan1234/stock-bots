@@ -1,56 +1,11 @@
 {
   "initial_capital": 10000,
-  "cash": 10685.449999999997,
-  "daily_trades": 0,
+  "cash": 10633.249999999996,
+  "daily_trades": 6,
   "daily_wins": 0,
   "last_reset_date": "2026-12-02",
   "positions": {},
   "trade_history": [
-    {
-      "action": "BUY",
-      "symbol": "INFY.NS",
-      "quantity": 3,
-      "price": 1166.0,
-      "strategy": "MARKET_OPEN"
-    },
-    {
-      "action": "SELL",
-      "symbol": "INFY.NS",
-      "quantity": 3,
-      "price": 1151.25,
-      "pnl": -44.25,
-      "reason": "STOP LOSS"
-    },
-    {
-      "action": "SELL",
-      "symbol": "HDFCBANK.NS",
-      "quantity": 5,
-      "price": 686.3,
-      "pnl": -8.75,
-      "reason": "STRATEGY SELL"
-    },
-    {
-      "action": "SELL",
-      "symbol": "KOTAKBANK.NS",
-      "quantity": 7,
-      "price": 442.45,
-      "pnl": 11.89999999999992,
-      "reason": "SQUARE OFF"
-    },
-    {
-      "action": "BUY",
-      "symbol": "ITC.NS",
-      "quantity": 13,
-      "price": 260.0,
-      "strategy": "MARKET_OPEN"
-    },
-    {
-      "action": "BUY",
-      "symbol": "INFY.NS",
-      "quantity": 2,
-      "price": 1163.0,
-      "strategy": "MARKET_OPEN"
-    },
     {
       "action": "BUY",
       "symbol": "HDFCBANK.NS",
@@ -756,6 +711,51 @@
       "price": 1351.0,
       "pnl": 0.0,
       "reason": "SQUARE OFF"
+    },
+    {
+      "action": "BUY",
+      "symbol": "HDFCBANK.NS",
+      "quantity": 4,
+      "price": 868.05,
+      "strategy": "MARKET_OPEN"
+    },
+    {
+      "action": "BUY",
+      "symbol": "RELIANCE.NS",
+      "quantity": 2,
+      "price": 1369.1,
+      "strategy": "MARKET_OPEN"
+    },
+    {
+      "action": "BUY",
+      "symbol": "ICICIBANK.NS",
+      "quantity": 2,
+      "price": 1646.0,
+      "strategy": "MARKET_OPEN"
+    },
+    {
+      "action": "SELL",
+      "symbol": "RELIANCE.NS",
+      "quantity": 2,
+      "price": 1369.1,
+      "pnl": 0.0,
+      "reason": "STRATEGY SELL"
+    },
+    {
+      "action": "SELL",
+      "symbol": "HDFCBANK.NS",
+      "quantity": 4,
+      "price": 859.65,
+      "pnl": -33.59999999999991,
+      "reason": "STRATEGY SELL"
+    },
+    {
+      "action": "SELL",
+      "symbol": "ICICIBANK.NS",
+      "quantity": 2,
+      "price": 1636.7,
+      "pnl": -18.59999999999991,
+      "reason": "STRATEGY SELL"
     }
   ]
 }
