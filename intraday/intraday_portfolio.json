@@ -1,28 +1,11 @@
 {
   "initial_capital": 10000,
-  "cash": 7948.749999999996,
-  "daily_trades": 5,
-  "daily_wins": 0,
+  "cash": 10618.849999999997,
+  "daily_trades": 6,
+  "daily_wins": 1,
   "last_reset_date": "2026-12-10",
-  "positions": {
-    "TCS.NS": {
-      "symbol": "TCS.NS",
-      "quantity": 1,
-      "avg_entry_price": 2647.3,
-      "current_price": 2688.0,
-      "stop_loss": 2647.3,
-      "take_profit": 2713.4825,
-      "strategy": "MARKET_OPEN"
-    }
-  },
+  "positions": {},
   "trade_history": [
-    {
-      "action": "BUY",
-      "symbol": "KOTAKBANK.NS",
-      "quantity": 8,
-      "price": 459.0,
-      "strategy": "MARKET_OPEN"
-    },
     {
       "action": "BUY",
       "symbol": "RELIANCE.NS",
@@ -765,6 +748,14 @@
       "price": 862.6,
       "pnl": -22.799999999999727,
       "reason": "STRATEGY SELL"
+    },
+    {
+      "action": "SELL",
+      "symbol": "TCS.NS",
+      "quantity": 1,
+      "price": 2670.1,
+      "pnl": 22.799999999999727,
+      "reason": "SQUARE OFF"
     }
   ]
 }

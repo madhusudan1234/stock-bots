@@ -22489,3 +22489,32 @@
 2026-12-10 12:55:51,191 | INFO    | intraday_portfolio |   TCS.NS: 1 shares | Entry: 2647.30 | Current: 2688.00 | P&L: +40.70 (+1.5%)
 2026-12-10 12:55:51,191 | INFO    | intraday_portfolio | =======================================================
 2026-12-10 12:55:51,192 | INFO    | main | Next scan in 15s...
+2026-12-10 23:27:42,442 | INFO    | main | ============================================================
+2026-12-10 23:27:42,442 | INFO    | main | Intraday Stock Trading Bot (NSE)
+2026-12-10 23:27:42,442 | INFO    | main | ============================================================
+2026-12-10 23:27:42,442 | INFO    | main | ============================================================
+2026-12-10 23:27:42,442 | INFO    | main | INTRADAY TRADING BOT
+2026-12-10 23:27:42,442 | INFO    | main | ============================================================
+2026-12-10 23:27:42,442 | INFO    | telegram | Telegram notifications enabled
+2026-12-10 23:27:42,442 | INFO    | intraday_portfolio | Loaded portfolio: 7948.749999999996 cash, 1 positions
+2026-12-10 23:27:42,543 | INFO    | live_fetcher | Yahoo crumb obtained
+2026-12-10 23:27:42,544 | INFO    | main | Capital: 7948.749999999996
+2026-12-10 23:27:42,544 | INFO    | main | Monitoring: RELIANCE.NS, TCS.NS, HDFCBANK.NS, INFY.NS, ICICIBANK.NS, HINDUNILVR.NS, SBIN.NS, BHARTIARTL.NS, KOTAKBANK.NS, ITC.NS
+2026-12-10 23:27:42,544 | INFO    | main | Scanning every 15 seconds
+2026-12-10 23:27:42,544 | INFO    | main | Stop Loss: 1.2% | Take Profit: 2.5%
+2026-12-10 23:27:42,544 | INFO    | main | Telegram: ON
+2026-12-10 23:27:42,544 | INFO    | main | Press Ctrl+C to stop
+
+2026-12-10 23:27:43,039 | INFO    | main | Positions exist - skipping market-open entry (resume mode)
+2026-12-10 23:27:43,039 | INFO    | main | Market closed. Market closed for the day
+2026-12-10 23:27:43,039 | INFO    | main | Closing remaining positions...
+2026-12-10 23:27:43,790 | INFO    | intraday_portfolio | SOLD TCS.NS @ 2670.1 | P&L: +22.80 (SQUARE OFF)
+2026-12-10 23:27:45,395 | INFO    | intraday_portfolio | =======================================================
+2026-12-10 23:27:45,395 | INFO    | intraday_portfolio | PORTFOLIO SUMMARY
+2026-12-10 23:27:45,395 | INFO    | intraday_portfolio | =======================================================
+2026-12-10 23:27:45,395 | INFO    | intraday_portfolio | Cash:             10618.85
+2026-12-10 23:27:45,395 | INFO    | intraday_portfolio | Positions Value:  0
+2026-12-10 23:27:45,395 | INFO    | intraday_portfolio | Total Value:      10618.85
+2026-12-10 23:27:45,395 | INFO    | intraday_portfolio | Total Return:     6.19%
+2026-12-10 23:27:45,395 | INFO    | intraday_portfolio | Today's Trades:   6 | Win Rate: 33.3%
+2026-12-10 23:27:45,395 | INFO    | intraday_portfolio | =======================================================
