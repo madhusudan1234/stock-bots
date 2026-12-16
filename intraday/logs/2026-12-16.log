@@ -16490,3 +16490,32 @@
 2026-12-16 11:35:14,581 | INFO    | intraday_portfolio |   HDFCBANK.NS: 6 shares | Entry: 874.20 | Current: 872.35 | P&L: -11.10 (-0.2%)
 2026-12-16 11:35:14,581 | INFO    | intraday_portfolio | =======================================================
 2026-12-16 11:35:14,583 | INFO    | main | Next scan in 15s...
+2026-12-16 19:40:53,499 | INFO    | main | ============================================================
+2026-12-16 19:40:53,499 | INFO    | main | Intraday Stock Trading Bot (NSE)
+2026-12-16 19:40:53,499 | INFO    | main | ============================================================
+2026-12-16 19:40:53,499 | INFO    | main | ============================================================
+2026-12-16 19:40:53,499 | INFO    | main | INTRADAY TRADING BOT
+2026-12-16 19:40:53,499 | INFO    | main | ============================================================
+2026-12-16 19:40:53,499 | INFO    | telegram | Telegram notifications enabled
+2026-12-16 19:40:53,500 | INFO    | intraday_portfolio | Loaded portfolio: 5331.349999999997 cash, 1 positions
+2026-12-16 19:40:53,682 | INFO    | live_fetcher | Yahoo crumb obtained
+2026-12-16 19:40:53,682 | INFO    | main | Capital: 5331.349999999997
+2026-12-16 19:40:53,682 | INFO    | main | Monitoring: RELIANCE.NS, TCS.NS, HDFCBANK.NS, INFY.NS, ICICIBANK.NS, HINDUNILVR.NS, SBIN.NS, BHARTIARTL.NS, KOTAKBANK.NS, ITC.NS
+2026-12-16 19:40:53,682 | INFO    | main | Scanning every 15 seconds
+2026-12-16 19:40:53,682 | INFO    | main | Stop Loss: 1.2% | Take Profit: 2.5%
+2026-12-16 19:40:53,682 | INFO    | main | Telegram: ON
+2026-12-16 19:40:53,682 | INFO    | main | Press Ctrl+C to stop
+
+2026-12-16 19:40:54,313 | INFO    | main | Positions exist - skipping market-open entry (resume mode)
+2026-12-16 19:40:54,314 | INFO    | main | Market closed. Market closed for the day
+2026-12-16 19:40:54,314 | INFO    | main | Closing remaining positions...
+2026-12-16 19:40:54,859 | INFO    | intraday_portfolio | SOLD HDFCBANK.NS @ 879.0 | P&L: +28.80 (SQUARE OFF)
+2026-12-16 19:40:55,455 | INFO    | intraday_portfolio | =======================================================
+2026-12-16 19:40:55,455 | INFO    | intraday_portfolio | PORTFOLIO SUMMARY
+2026-12-16 19:40:55,456 | INFO    | intraday_portfolio | =======================================================
+2026-12-16 19:40:55,456 | INFO    | intraday_portfolio | Cash:             10605.35
+2026-12-16 19:40:55,456 | INFO    | intraday_portfolio | Positions Value:  0
+2026-12-16 19:40:55,456 | INFO    | intraday_portfolio | Total Value:      10605.35
+2026-12-16 19:40:55,456 | INFO    | intraday_portfolio | Total Return:     6.05%
+2026-12-16 19:40:55,456 | INFO    | intraday_portfolio | Today's Trades:   6 | Win Rate: 33.3%
+2026-12-16 19:40:55,456 | INFO    | intraday_portfolio | =======================================================
