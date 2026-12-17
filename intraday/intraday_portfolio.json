@@ -1,9 +1,9 @@
 {
   "initial_capital": 10000,
   "cash": 10605.349999999997,
-  "daily_trades": 6,
-  "daily_wins": 1,
-  "last_reset_date": "2026-12-16",
+  "daily_trades": 0,
+  "daily_wins": 0,
+  "last_reset_date": "2026-12-17",
   "positions": {},
   "trade_history": [
     {
